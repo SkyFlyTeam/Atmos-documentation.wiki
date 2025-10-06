@@ -143,7 +143,7 @@ O corpo da pull request deve conter:
 ### Processo de Merge
 1. Garantir que todos os testes passem
 2. Resolver conflitos antes da revisão
-3. Squash commits quando apropriado
+3. Rebase commits quando apropriado
 4. Deletar branch após merge aprovado
 
 ## 5. Exemplos Completos
