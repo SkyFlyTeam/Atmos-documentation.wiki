@@ -1,4 +1,6 @@
-# Visão do projeto 🚀
+# Atmos - Sistema de Coleta de Dados de Estações Meteorológicas
+
+## Visão do projeto 🚀
 
  Nos tempos atuais, acidentes relacionados a condições meteorológicas (como deslizamentos de terra, inundações etc.) têm se tornado cada vez mais frequentes. Como consequência, áreas mais carentes da região de São José dos Campos sofrem de forma mais intensa com essas situações e, o mais grave: não possuem nenhum tipo de aviso ou alerta em casos de incidentes dessa magnitude.
 
