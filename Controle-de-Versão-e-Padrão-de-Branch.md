@@ -36,7 +36,6 @@ Nosso sistema de versionamento segue a estrutura `x.y.z`, onde:
 As versões são marcadas através de:
 - **Tags Git:** `v1.2.3`, `v2.0.0-beta`, `v1.5.1`
 - **Releases:** Cada versão possui release notes detalhando as mudanças
-- **CHANGELOG.md:** Registro histórico de todas as alterações por versão
 
 ---
 
@@ -112,30 +111,29 @@ O corpo da pull request deve conter:
 2. **O que foi feito**: Lista das principais alterações implementadas
 3. **Como testar**: Instruções passo-a-passo para validar as mudanças
 
-#### Template Sugerido:
+#### Template Implementado:
 ```markdown
-## Contexto
-[Descreva o problema ou necessidade que motivou esta implementação]
+# [NOME_DA_TASK](LINK_DA_TASK)
 
-## O que foi implementado
-- [ ] Funcionalidade A
-- [ ] Funcionalidade B
-- [ ] Correção C
+## O que foi feito:
+- Adicionado...
+- Corrigido bug...
 
-## Como testar
-1. Faça checkout da branch
-2. Execute os comandos...
-3. Verifique se...
-
-## Observações
-[Informações adicionais relevantes para os revisores]
+## Como testar:
+1. Vá para a página inicial da aplicação...
+2. Clique no botão...
+- **Casos específicos de teste:**
+    - Validando o formulário: Caso o usuário...
+    
+## Checklist 
+- [ ] Adicionado novas dependências
 ```
 
 ## 4. Boas Práticas
 
 ### Revisão de Código
 - **Obrigatório:** Pelo menos 2 aprovações do time antes do merge
-- **Recomendado:** Revisão por desenvolvedores seniores em mudanças críticas
+- **Recomendado:** Revisão por desenvolvedores que possui tasks relacionadas
 
 ### Qualidade do Código
 - Commits devem ser atômicos (uma funcionalidade/correção por commit)
