@@ -141,3 +141,5 @@ Para que uma nova funcionalidade (feature branch) seja integrada à branch `deve
 - **Correções Necessárias:** Se houver reprovação em qualquer uma das etapas, o PR é bloqueado. O desenvolvedor responsável deve realizar os ajustes necessários e submeter o código para uma nova rodada de aprovações.
 
 <br>
+
+![Sem título](https://github.com/user-attachments/assets/1d7cf2d1-75bc-4782-9e6b-f6b9f37b52ca)
