@@ -115,3 +115,6 @@ Ao integrar novas alterações nas branches principais, o pipeline executa o dep
 
 Todas as rotas do backend são encontradas no Swagger, ao acessar no servidor localhost: {porta}
 
+<img src = "https://raw.githubusercontent.com/SkyFlyTeam/Atmos-documentation/refs/heads/main/docs/img/swagger.png">
+
+
