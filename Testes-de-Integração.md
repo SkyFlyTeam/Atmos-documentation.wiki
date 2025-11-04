@@ -1,7 +1,6 @@
 ## 1. Objetivo
 Validar a **integração** e o **fluxo de dados** entre os módulos da aplicação, contemplando:
 - Fluxos ponta a ponta (`API → Controlador → Banco`);
-
 <br>
 
 ## 2. Escopo
