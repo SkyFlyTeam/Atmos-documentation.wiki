@@ -1,16 +1,13 @@
 ## 1. Objetivo
 Validar a **integração** e o **fluxo de dados** entre os módulos da aplicação, contemplando:
 - Fluxos ponta a ponta (`API → Controlador → Banco`);
-- Comunicação dos microsserviços da aplicação (`Envio de dados dos sensores → Receptor de dados → Processador de dados → API`).
 
 <br>
 
 ## 2. Escopo
 Os testes devem abranger:
 - **Fluxos críticos de negócio (MVP);**
-- **Comunicação entre microsserviços;**
 - **Persistência e consistência de dados** entre bancos (MongoDB e PostgreSQL);
-- **Consumo das APIs** pelo frontend.
 
 <br>
 
