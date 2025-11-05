@@ -1,4 +1,5 @@
 🏠 Home
+- [[home]]
 
 💡 Produto
 - [[teste]]
