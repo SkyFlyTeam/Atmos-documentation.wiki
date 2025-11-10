@@ -88,4 +88,4 @@ Os testes de integração serão executados em **Merge Requests (MR)**, devido a
 
 9. Como desenvolver Testes de Integração
 
-Para escrever testes de integração é necessário que todas as tasks relacionadas estejam concluídas e mergeadas corretamente. É esperado que o teste de integração teste a funcionalidade 
+Para escrever testes de integração é necessário que todas as tasks relacionadas estejam concluídas e mergeadas corretamente. É esperado que o teste de integração teste a funcionalidade relacionada a ela e todos os componentes envolvendo a si estejam transmitindo dados e se comunicando corretamente. Todos os testes devem ser criados na pasta /test/integration e ser testados localmente antes de ser enviado para a origin. Após ser enviado, ele irá rodar pela pipeline e deve funcionar corretamente assim como foi localmente. 
