@@ -74,6 +74,7 @@ Os testes de integração serão executados em **Merge Requests (MR)**, devido a
 ### 8.3 Desenvolvimento (FEAT → DEVELOP)
 - Cada desenvolvedor é responsável por uma funcionalidade; após concluir as tasks relacionadas, será **desenvolvido o teste de integração** (quando aplicável).  
   Para isso, cria-se uma **branch de teste** a partir da **última `feat`**, seguindo o padrão da equipe; com os testes **passando localmente**, realiza-se o **merge** dessa branch de teste na `feat` correspondente.
+- O desenvolvedor deve rodar todos os testes localmente primeiro
 - No **MR para `develop`**, **todos os testes** (incluindo o recém-adicionado) são executados. Em caso de falha, o **desenvolvedor corrige** na própria branch.
 - Com **sucesso nos testes**, a branch é integrada em `develop`.
 
