@@ -35,8 +35,9 @@ Entenda o que o Atmos faz e como funciona:
 ### ⚙️ Processos
 Como trabalhamos e organizamos o desenvolvimento:
 - **[[Metodologia Scrum]]** - Sprints, cerimônias, papéis e fluxo de trabalho
-- **[[Controle de Versão e Padrão de Branch]]** - Versionamento semântico e estratégia de releases
-- **[[Padrão de Branches]]** - Nomenclatura, commits, PRs e code review
+- **[[Visão Geral de Processos]]** - Visão consolidada integrando Scrum, versionamento e Git Flow
+- **[[Fluxo de Desenvolvimento]]** - Padrões de branches, commits, PRs e fluxo Git
+- **[[Controle de Versão]]** - Versionamento semântico e política de releases
 
 ### 🤖 DevOps
 Qualidade, testes e infraestrutura:
