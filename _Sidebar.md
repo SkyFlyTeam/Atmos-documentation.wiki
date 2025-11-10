@@ -8,8 +8,9 @@
 
 ⚙️ Processos
 - [[Metodologia Scrum]]
-- [[Controle de Versão e Padrão de Branch]]
-- [[Padrão de Branches]]
+- [[Visão Geral de Processos]]
+- [[Fluxo de Desenvolvimento]]
+- [[Controle de Versão]]
 
 🤖 DevOps
 - [[Quality Assurance]]
