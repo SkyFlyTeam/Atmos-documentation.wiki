@@ -1,67 +1,52 @@
 # 📘 Quality Assurance (QA)
 
 ## 🏁 Introdução — Objetivo da Área de QA
-A área de **Quality Assurance (QA)** tem como objetivo **prevenir defeitos**, **medir a saúde do produto** e **automatizar verificações** para que problemas sejam detectados **antes** de afetar o usuário. Em nosso projeto (estações ESP32 → **Mosquitto/MQTT** → **Python Ingestor** → **MongoDB** → Processador → **PostgreSQL** → **Backend/Frontend**), o QA garante que:
-1) **O código** é íntegro, legível, seguro e testado;  
-2) **Os processos** (build/test/deploy) são previsíveis e repetíveis;  
-3) **O produto/dados** (estações, ingestão, pipelines, bancos) mantém **disponibilidade, latência, integridade e completude**;  
-4) **As métricas** são **coletadas automaticamente** e **inspecionáveis** em dashboards/alertas para **decisão rápida**.
+A área de **Quality Assurance (QA)** tem como objetivo **prevenir defeitos**, **medir a saúde do produto** e **automatizar verificações** para que problemas sejam detectados **antes** de afetar o usuário.
 
+**Com os testes implementados (unitários, integrados e de sistema), o QA garante que:**
+1) **O código** é confiável: regras de negócio e validações essenciais passam em testes **unitários**;  
+2) **A integração** entre componentes funciona: **APIs, bancos (MongoDB/PostgreSQL) e ingestor** trocam dados corretamente em **testes de integração**;  
+3) **Os fluxos críticos do produto** funcionam ponta a ponta: da publicação no **MQTT (Mosquitto)** até a exibição no **Frontend**, comprovado por **testes de sistema/E2E**;  
+4) **A qualidade é visível e mensurável**: cobertura de testes e métricas de processo são acompanhadas no pipeline (**GitHub Actions**) e no **Jira**, permitindo **decisões rápidas** e ações corretivas.
 
-## 🧱 Stack (resumo)
-- **Backend:** Node.js + TypeScript
-- **Frontend:** React
-- **Ingestão:** Python consumindo **Mosquitto (MQTT)**
-- **Bancos:** **MongoDB** (dados brutos) e **PostgreSQL** (dados tratados)
-- **Organização:** **Jira** (board de tarefas, prazos e status)
-- **Automação mínima:** **GitHub Actions** para lint + testes + cobertura; relatório simples de métricas
+## 💎 Sobre Qualidade de Código
 
+| Indicador | O que é: | Como deve ser: | Resultado esperado: | Por que (racional da meta): |
+|---|---|---|---|---|
+| **Coverage (Cobertura)** | Percentual de linhas cobertas pelos testes (consolidado). | Enviar relatório de cobertura (Jest/nyc) no CI. | **≥ 66%** no projeto (ou no *New Code*). | Dá segurança a refatorações e reduz regressões com custo aceitável num projeto semestral. |
+| **Coverage on New Code** | Cobertura apenas do código novo/modificado no período (leak). | Definir *New Code* (por data ou branch) e exigir cobertura. | **≥ 80%** no *New Code*. | Mantém padrão alto no que entra agora, evitando “dívida futura”. |
+| **Bugs** | Achados que indicam defeitos reais (confiabilidade). | Quality Gate proibindo Bugs **≥ Major**. | **0 Bugs Major+**. | Evita falhas críticas percebidas pelo usuário. |
+| **Vulnerabilities** | Achados de segurança (Security). | Quality Gate proibindo Vulnerabilities **≥ Major**. | **0 Vulnerabilities Major+**. | Reduz risco de incidentes de segurança. |
+| **Security Hotspots** | Trechos que exigem revisão manual de segurança. | Revisar e resolver hotspots dentro da sprint. | **100% revisados** no período. | Garante *due diligence* mínima em segurança. |
+| **Code Smells** | Problemas de manutenibilidade classificados por severidade. | Bloquear **Critical** no PR; criar tarefas para **Major**. | **0 Critical**, **Major < 20**. | Evita acumular dívida que encarece futuras entregas. |
+| **Duplications (%)** | Percentual de código duplicado. | Quality Gate com limite máximo. | **< 3%**. | Minimiza inconsistências e reduz manutenção. |
+| **Complexity / Cognitive Complexity** | Medida de complexidade do fluxo de controle e compreensão. | Monitorar média por arquivo/módulo e *top offenders*. | **Média ≤ 10** por arquivo crítico. | Código simples é mais testável e menos propenso a bugs. |
+| **Maintainability Rating** | Nota (A–E) baseada em dívida técnica (smells). | Quality Gate exigindo **A**. | **A**. | Mantém saúde do código visível e padronizada. |
+| **Reliability Rating** | Nota (A–E) baseada em Bugs. | Quality Gate exigindo **A**. | **A**. | Foco contínuo na ausência de defeitos conhecidos. |
+| **Security Rating** | Nota (A–E) baseada em Vulnerabilities. | Quality Gate exigindo **A**. | **A**. | Padrão mínimo de segurança para release. |
+| **Technical Debt** | Esforço estimado para corrigir smells (em horas/dias). | Acompanhar tendência e queimar *Critical* por sprint. | Tendência **decrescente**. | Mantém o produto sustentável no médio prazo. |
+| **Debt Ratio** | Dívida técnica / esforço de desenvolvimento. | Quality Gate com teto. | **≤ 5%**. | Mantém dívida proporcional e sob controle. |
+| **Quality Gate Status** | Resultado da política (gate) aplicada ao projeto/PR. | Gate obrigatório no PR e na *main*. | **Pass** para poder mergear. | Centraliza os critérios e automatiza a decisão de qualidade. |
 
+### 🎯 Por que escolhemos o SonarQube 
+Escolhemos o SonarQube porque, entre tantas ferramentas, é uma das poucas que unem governança real de qualidade com praticidade no dia a dia: ele aplica quality gates que bloqueiam o merge quando critérios objetivos não são atendidos (cobertura, duplicação, severidades), decora o PR com o diagnóstico direto onde a decisão acontece, foca em New Code para promover melhoria contínua sem paralisar o legado e oferece um painel único que consolida bugs, vulnerabilidades, security hotspots, code smells, duplicações, complexidade, ratings (A–E) e dívida técnica. Além disso, integra-se naturalmente ao CI/CD, funciona bem em monorepos e múltiplas linguagens, permite ajustar perfis de regras ao contexto do time e entrega um ROI alto: é simples de adotar, reduz discussões subjetivas em revisão e eleva o nível de qualidade de forma consistente e mensurável.
 
-## 🎯 O que vamos medir (SLIs) e metas (SLOs) com justificativa
-> **SLI** = indicador medido. **SLO** = meta para o SLI.
+## 💎 Sobre Qualidade de Processos
 
-| SLI (o que medimos) | SLO (meta) | Por quê (justificativa objetiva) |
-|---|---|---|
-| **Cobertura de testes — API** | **≥ 80%** | Rotas e regras do backend são o núcleo; 80% dá boa confiança sem travar o time. |
-| **Cobertura de testes — Web** | **≥ 70%** | Componentes mudam com frequência; 70% cobre fluxos principais sem excesso de mocks. |
-| **Cobertura de testes — Ingestor (Python)** | **≥ 75%** | Ingestão é crítica; 75% foca nas partes que podem derrubar dados. |
-| **Duplicação de código** | **≤ 3%** | Evita bugs “gêmeos” e facilita manutenção com pouco esforço. |
-| **CFR (Change Failure Rate)** | **≤ 10%** | Tolerável para equipe pequena; incentiva revisão e testes básicos antes do deploy. |
-| **MTTR (tempo médio de reparo)** | **≤ 72h** | Sem plantão; 72h é realista para identificar e corrigir. |
-| **Deployment Frequency (main/staging)** | **≥ 1/semana** | Ritmo compatível com sprints semanais e feedback contínuo. |
-| **Latência ingestão p95 (publish → Mongo)** | **≤ 2s** | “Quase tempo real” para dashboards e alertas simples. |
-| **Perda de mensagens** | **≤ 0,1%** | Rede pode falhar; margem pequena com retries. |
-| **Atraso Mongo → Postgres p95** | **≤ 60s** | Lote curto mantém dados sincronizados sem sobrecarregar. |
-| **Completude de série (por sensor/dia)** | **≥ 98%** | Aceita pequenas indisponibilidades sem comprometer análise. |
-| **Uptime do ingestor (mês)** | **≥ 99,0%** | Factível com reinício automático e monitor leve. |
+| Indicador | O que é: | Como deve ser: | Resultado esperado: | Por que (racional da meta): |
+|---|---|---|---|---|
+| **Automação de Build, Testes e Deploy** | Pipeline que compila, testa (unit/integrado/sistema) e faz deploy quando há mudanças. | **Testes:** a cada commit na **develop/main**. **Deploy:** a cada commit na **main**. | Pipeline no **GitHub Actions** ativo e **passando** conforme regras. | Automatização reduz erros manuais, dá feedback rápido e cria histórico de qualidade. |
+| **Documentação Contínua** | Atualização de RF/RNF e artefatos técnicos ao longo do desenvolvimento. | Atualizar doc a cada merge significativo; publicar versões (Pages/S3). | RFs/RNFs **sempre atualizados**. | Documentação viva reduz retrabalho e desalinhamento com stakeholders. |
+| **Escalabilidade de Processos** | Manter qualidade e produtividade com aumento de demanda. | Monitorar tempos e bugs antes/depois de picos. | **Baixa degradação**; se subir, **registrar e agir**. | Detecta cedo gargalos e evita acumular dívida técnica. |
+| **Gestão Visual de Tarefas – SCRUM** | Kanban/Scrum com etapas claras (To Do, In Progress, Done). | **Jira** com tasks organizadas e alinhadas à sprint. | Quadro atualizado e refletindo a realidade do time. | Transparência operacional e priorização eficaz sem adicionar novas ferramentas. |
+| **Cycle Time** | Tempo de **In Progress** → **Done**. | Medir pelo histórico de status no Jira (Control Chart). | Mediana **≤ 3 dias** (histórias “M”). | Indica eficiência de execução e remoção de bloqueios. |
+| **Lead Time for Changes** | **Primeiro commit** → **produção**. | Timestamps do GitHub + evento de deploy. | Mediana **≤ 2 dias** (hotfix **≤ 4h**). | Reflete a velocidade de valor entregue ao usuário. |
+| **Tempo em revisão (PR Review Time)** | Abertura do PR → 1º approve. | Timestamps do PR no GitHub. | Mediana **≤ 8h úteis**. | Reduz “fila” de revisão e acelera merges seguros. |
+| **Tempo até começar (Queue/Wait)** | “To Do” → “In Progress”. | Timestamps de mudança de status no Jira. | Mediana **≤ 2 dias**. | Garante que priorização vira execução de fato. |
+| **Throughput** | Itens concluídos por semana/sprint. | Relatórios Jira (Created vs Resolved, Done). | Tendência **estável/crescente**. | Estima capacidade e ajuda a planejar sprints realistas. |
+| **Flow Efficiency** | (Tempo de trabalho ativo) / (Tempo total). | Marcação de “bloqueado” + timestamps no Jira. | **≥ 35%** (subindo 5 p.p./mês). | Expõe ociosidade e filas; orienta melhorias de processo. |
+| **Changes Requested Count (CRC)** | Nº de reviews com **CHANGES_REQUESTED** em um PR. | Workflow registra contagem por PR e etiqueta quando > 0. | Mediana **≤ 1** por PR. | Alto CRC indica retrabalho; melhorar checklists, descrição e testes locais. |
 
-> **Observação:** A **implementação dos testes** (unitários e integrados) é de outra parte do projeto; aqui definimos **apenas as metas** que serão cobradas nos relatórios de QA.
-
-
-## 🔎 Ferramentas para Métricas (e por que escolhemos)
-
-| Área | Ferramenta | Por que ela | Automação no CI/CD |
-|---|---|---|---|
-| **Cobertura de testes** | **Relatórios nativos** (Jest `lcov.info`, Pytest `coverage.xml`) | Já estão no ecossistema; **gratuito** e simples. | GitHub Actions publica cobertura no **job summary** e gera **badge** (opcional: Codecov para visual). |
-| **Qualidade de código** | **ESLint/Prettier** (JS/TS) e **Ruff/Black/mypy** (Python) | Pegam erros triviais e padronizam estilo **sem custo**. | Rodam em todos os PRs; falhas **quebram o build**. |
-| **Duplicação simples** | **SonarQube Community (opcional)** | Mede duplicação/complexidade num lugar só; **free** self-host. | Step de scan no Actions; gera “Quality Gate” simples. |
-| **Processo (CFR, MTTR, Deploy/semana)** | **Jira** | A equipe já usa; dashboards prontos. | (Opcional) GitHub Actions agenda script que lê a API do Jira e atualiza um `.md` com os números. |
-| **Produto (latência, perda, atraso, completude, uptime)** | **Script Python “Metrics Collector”** | Um único script mede tudo via MongoDB/Mosquitto/Postgres; **controle total** sem instalar stack pesada. | **Actions agendado (cron)** executa o script, salva CSV/JSON como artefato e atualiza uma tabela `.md` de métricas. |
-
-> Ideia central: **GitHub Actions + relatórios nativos + um script de coleta** já cobrem 90% do que precisamos **sem infraestrutura extra**.
-
-## 🔄 Rotina de Governança de Qualidade
-- **Daily:** checar painéis (builds, falhas, ingestão, alertas ativos).  
-- **Weekly:** revisar SLOs violados; criar/fechar issues no Jira com causa-raiz e ação preventiva.  
-- **Por Sprint:** ajustar alvos, priorizar hotspots (Sonar), manter dívida técnica sob controle.
-
-## ✅ Por que estas ferramentas são ideais
-
-* **GitHub Actions**: já está no repositório, é gratuito e permite **automatizar por pipeline** (lint, testes, cobertura e cron para coleta de métricas) usando **secrets** sem infra extra.
-* **Relatórios nativos (Jest/Pytest)**: entregam **cobertura** out-of-the-box; números fáceis de publicar no summary do Actions ou em um **badge** (opcional: **Codecov** para visual).
-* **ESLint/Prettier (JS/TS) e Ruff/Black/mypy (Python)**: padronizam e evitam erros triviais **sem custo**; rodam em todo PR e **quebram o build** quando necessário.
-* **Jira**: a equipe já usa; serve para organizar tarefas e extrair métricas de **processo** (CFR, MTTR, deploy/semana) via API, que o Actions pode **atualizar automaticamente** em um `.md`.
-* **Script Python “Metrics Collector”**: mede **latência, perda, atraso, completude e uptime** consumindo **MongoDB, PostgreSQL e Mosquitto `$SYS`**; roda em **cron do Actions**, gera **CSV/JSON** e atualiza a tabela de métricas sem precisar subir Prometheus/Grafana.
-* **SonarQube Community**: agrega **duplicação/complexidade** em um único scan **free** com “quality gate” simples no CI.
-
+> **Notas:**  
+> - As metas de cobertura e métricas são acompanhadas pelo QA; a **implementação dos testes** é responsabilidade das respectivas equipes (backend, frontend e ingestor).  
+> - O pipeline no **GitHub Actions** registra cobertura e resultados; o **Jira** subsidia métricas de processo (CFR/MTTR).
