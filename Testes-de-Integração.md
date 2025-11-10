@@ -85,3 +85,7 @@ Os testes de integração serão executados em **Merge Requests (MR)**, devido a
 
 ### 8.5 Desenvolvimento (RELEASE → MAIN)
 - Após **bugfixes** e com **todos os testes aprovados**, cria-se o **MR para `main`**, onde os testes **rodam novamente**.
+
+9. Como desenvolver Testes de Integração
+
+Para escrever testes de integração é necessário que todas as tasks relacionadas estejam concluídas e mergeadas corretamente. É esperado que o teste de integração teste a funcionalidade 
