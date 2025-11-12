@@ -13,7 +13,7 @@
 - [[Controle de Versão]]
 
 🤖 DevOps
-- [[Quality Assurance]]
+- [[Garantia de Qualidade]]
 - [[Testes Unitários]]
 - [[Testes de Integração]]
 - [[Guia de Deploy]]
