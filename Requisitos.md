@@ -417,8 +417,3 @@ RFN07 → US-05 → AT-15 → Branch (AT-15-autenticacao-jwt) → Commits → Te
 - **SUS:** System Usability Scale, métrica de usabilidade
 - **PBL:** Problem-Based Learning, aprendizagem baseada em problemas
 
----
-
-**Documento mantido por:** Scrum Master  
-**Última atualização:** Novembro 2025  
-**Versão:** 1.0
