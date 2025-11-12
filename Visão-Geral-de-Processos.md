@@ -33,7 +33,7 @@ O projeto é dividido em **3 sprints** com entregas incrementais.
 | Cerimônia | Quando | Duração | Objetivo |
 |-----------|--------|---------|----------|
 | **Sprint Planning** | Início da sprint | 2-4h | Definir Sprint Backlog e distribuir tasks |
-| **Daily Scrum** | Diariamente | 15min | Sincronizar progresso e identificar impedimentos |
+| **Daily Scrum** | Diariamente | 10min | Sincronizar progresso e identificar impedimentos |
 | **Sprint Review** | Final da sprint | 1-2h | Demonstrar entregas e coletar feedback |
 | **Sprint Retrospective** | Após Review | 1h | Analisar eficácia da equipe e definir melhorias |
 

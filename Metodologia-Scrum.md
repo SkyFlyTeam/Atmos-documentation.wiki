@@ -49,7 +49,7 @@ O desenvolvimento é dividido em **3 sprints** (ciclos de entrega), cada uma com
 
 ### Daily Scrum (Stand-up)
 - **Quando:** Diariamente
-- **Duração:** 15 minutos
+- **Duração:** 10 minutos
 - **Participantes:** Todo o time
 - **Formato:**
   - O que fiz ontem?
