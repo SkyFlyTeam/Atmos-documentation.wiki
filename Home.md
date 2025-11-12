@@ -29,7 +29,7 @@ O **Atmos** é uma aplicação web moderna e responsiva, capaz de:
 ### 💡 Produto
 Entenda o que o Atmos faz e como funciona:
 - **[[Visão do Produto]]** - Objetivos, público-alvo e principais funcionalidades
-- **[[Requisitos e Backlog]]** - Requisitos funcionais, não funcionais e backlog priorizado
+- **[[Requisitos]]** - Requisitos funcionais, não funcionais e backlog priorizado
 - **[[Arquitetura do Sistema]]** - Componentes, fluxo de dados e stack tecnológica
 
 ### ⚙️ Processos
