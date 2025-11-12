@@ -2,8 +2,8 @@
 - [[Home]]
 
 💡 Produto
-- [[Resultados]]
 - [[Visão do Produto]]
+- [[Resultados]]
 - [[Requisitos]]
 - [[Arquitetura do Sistema]]
 
