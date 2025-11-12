@@ -14,6 +14,7 @@
 
 🤖 DevOps
 - [[Garantia de Qualidade]]
+- [[Rastreabilidade de Requisitos]]
 - [[Testes Unitários]]
 - [[Testes de Integração]]
 - [[Guia de Deploy]]
