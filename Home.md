@@ -31,6 +31,7 @@ Entenda o que o Atmos faz e como funciona:
 - **[[Visão do Produto]]** - Objetivos, público-alvo e principais funcionalidades
 - **[[Requisitos]]** - Requisitos funcionais, não funcionais e backlog priorizado
 - **[[Arquitetura do Sistema]]** - Componentes, fluxo de dados e stack tecnológica
+- **[[Resultados]]** - Entregáveis funcionais e não funcionais do projeto
 
 ### ⚙️ Processos
 Como trabalhamos e organizamos o desenvolvimento:
@@ -42,6 +43,7 @@ Como trabalhamos e organizamos o desenvolvimento:
 ### 🤖 DevOps
 Qualidade, testes e infraestrutura:
 - **[[Garantia de Qualidade]]** - Métricas, SLIs, SLOs e ferramentas de QA
+- **[[Rastreabilidade de Requisitos]]** - Rastreamento de requisitos e validação
 - **[[Testes Unitários]]** - Estratégia e implementação de testes unitários
 - **[[Testes de Integração]]** - Testes end-to-end e integração contínua
 - **[[Guia de Deploy]]** - Instalação, configuração e deploy automático

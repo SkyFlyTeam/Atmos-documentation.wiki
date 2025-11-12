@@ -5,6 +5,7 @@
 - [[Visão do Produto]]
 - [[Requisitos]]
 - [[Arquitetura do Sistema]]
+- [[Resultados]]
 
 ⚙️ Processos
 - [[Metodologia Scrum]]
