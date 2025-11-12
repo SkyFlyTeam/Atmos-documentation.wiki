@@ -3,7 +3,7 @@
 
 💡 Produto
 - [[Visão do Produto]]
-- [[Requisitos e Backlog]]
+- [[Requisitos]]
 - [[Arquitetura do Sistema]]
 
 ⚙️ Processos
