@@ -41,7 +41,7 @@ Como trabalhamos e organizamos o desenvolvimento:
 
 ### 🤖 DevOps
 Qualidade, testes e infraestrutura:
-- **[[Quality Assurance]]** - Métricas, SLIs, SLOs e ferramentas de QA
+- **[[Garantia de Qualidade]]** - Métricas, SLIs, SLOs e ferramentas de QA
 - **[[Testes Unitários]]** - Estratégia e implementação de testes unitários
 - **[[Testes de Integração]]** - Testes end-to-end e integração contínua
 - **[[Guia de Deploy]]** - Instalação, configuração e deploy automático
@@ -125,7 +125,7 @@ Acompanhamos continuamente as seguintes métricas:
 | **Deploy Frequency** | ≥ 1/semana | Frequência de entregas |
 | **Uptime (Ingestor)** | ≥ 99% | Disponibilidade do sistema |
 
-📌 **Veja todas as métricas:** [[Quality Assurance]]
+📌 **Veja todas as métricas:** [[Garantia de Qualidade]]
 
 ---
 
@@ -151,7 +151,7 @@ Mantemos padrões rigorosos de qualidade com métricas definidas para garantir a
 - **Deploy Frequency:** ≥ 1 deploy por semana
 - **Uptime do sistema:** ≥ 99%
 
-📌 **Veja todas as métricas:** [[Quality Assurance]]
+📌 **Veja todas as métricas:** [[Garantia de Qualidade]]
 
 ---
 
