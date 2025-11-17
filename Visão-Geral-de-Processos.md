@@ -196,7 +196,7 @@ Push/Merge → GitHub Actions → Build & Test → Deploy AWS
 | **Deploy Frequency** | ≥ 1/semana | Frequência de deploys |
 | **Code Review Time** | ≤ 24h | Tempo médio de revisão |
 
-📌 **Métricas de qualidade:** [[Quality Assurance]]
+📌 **Métricas de qualidade:** [[Garantia de Qualidade]]
 
 ---
 
@@ -227,7 +227,7 @@ Cliente → RFN → User Story → Task (Jira) → Branch → Commits → PR →
 - **[[Metodologia Scrum]]** - Detalhes sobre cerimônias, papéis e gestão de backlog
 - **[[Controle de Versão]]** - Versionamento semântico e política de releases
 - **[[Fluxo de Desenvolvimento]]** - Padrões de branches, commits e PRs
-- **[[Quality Assurance]]** - Métricas, SLIs, SLOs e ferramentas de QA
+- **[[Garantia de Qualidade]]** - Métricas, SLIs, SLOs e ferramentas de QA
 - **[[Guia de Deploy]]** - CI/CD, ambientes e operações
 
 ---
