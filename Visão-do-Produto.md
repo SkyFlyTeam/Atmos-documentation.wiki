@@ -8,26 +8,6 @@ Diante desse cenário, em parceria com a empresa Tecsus, desenvolvemos o **Atmos
 
 ---
 
-## 📊 Value Proposition Canvas
-
-O diagrama abaixo ilustra a proposta de valor do Atmos, mostrando como o produto atende às necessidades e dores dos clientes:
-
-<img src="https://github.com/SkyFlyTeam/Atmos-documentation/blob/main/docs/img/Value%20Proposition%20Canvas%20-%20Atmos.png?raw=true" alt="Value Proposition Canvas - Atmos">
-
-### Entendendo o Canvas
-
-**🎯 Perfil do Cliente (lado direito):**
-- **Ganhos:** Benefícios que os clientes desejam obter
-- **Tarefas:** Atividades que precisam realizar
-- **Dores:** Problemas e frustrações que enfrentam
-
-**💡 Proposta de Valor (lado esquerdo):**
-- **Criadores de Ganho:** Como o produto gera valor
-- **Produto & Serviço:** O que oferecemos
-- **Alívio de Dores:** Como resolvemos os problemas
-
----
-
 ## Objetivo 🎯
 
 O sistema Atmos tem como objetivo principal:
