@@ -19,5 +19,5 @@
 - [[Rastreabilidade de Requisitos]]
 - [[Testes Unitários]]
 - [[Testes de Integração]]
-- [[Guia de Deploy]]
+- [[Arquitetura e Deploy Automático]]
 
