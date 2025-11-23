@@ -1,5 +1,3 @@
-# Arquitetura e Deploy Automático
-
 ## 1. Arquitetura
 
 A aplicação **Atmos** está hospedada em uma máquina virtual fornecida pela **Hostinger**, escolhida pelo seu excelente custo-benefício e boa capacidade computacional. O ambiente utiliza o sistema operacional **Ubuntu Linux** pela sua leveza, estabilidade e ampla compatibilidade com ferramentas de produção.  
