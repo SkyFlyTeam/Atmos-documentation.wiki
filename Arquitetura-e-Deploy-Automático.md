@@ -46,7 +46,8 @@ A máquina foi dividida em dois ambientes isolados: **Produção** e **Staging**
 
 ### 1.6 Teste de Carga e Teste de Estresse
 
-<img width="1919" height="569" alt="image" src="https://github.com/user-attachments/assets/ffc3c6a7-7a0e-480d-9f33-70c5501c0ba2" />
+<img width="1918" height="448" alt="image" src="https://github.com/user-attachments/assets/8404fdb6-190f-42a1-a99b-2e23df5190d4" />
+
 
 
 ---
