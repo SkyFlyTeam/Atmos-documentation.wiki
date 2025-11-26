@@ -16,10 +16,10 @@ A arquitetura atual foi dimensionada com margem de segurança, permitindo que o 
 
 Os custos estimados da infraestrutura são:
 
-- **Máquina Hostinger:** XX/mês  
-- **Domínio:** XX/ano  
+- **Máquina Hostinger:** R$ 54,99/mês  
+- **Domínio:** R$ 81,99/ano  
 
-No total, o cliente terá um investimento aproximado de **XX por mês**.
+No total, o cliente terá um investimento aproximado de **R$ 61,82 por mês**.
 
 ### 1.3 Política de Dados e Segurança
 
